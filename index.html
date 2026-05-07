@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Click Me!</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Go on, then.</h1>
+    <p class="subtitle">You know you want to.</p>
+    <button id="clickBtn" class="click-btn" onclick="handleClick()">
+      Click Me
+    </button>
+    <p id="message" class="message"></p>
+    <div id="counter-wrap" class="counter-wrap">
+      <span id="counter">0</span> clicks
+    </div>
+  </div>
+  <div id="burst-container"></div>
+  <script src="script.js"></script>
+</body>
+</html>
